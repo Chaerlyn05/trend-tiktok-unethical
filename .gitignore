@@ -1,0 +1,15 @@
+# Python virtual environment & bytecode
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated videos (exceeds GitHub 100 MB limit)
+*.mp4
+
+# Local copyrighted audio files
+*.mp3
+*.wav
+
+# Temporary preview dumps
+previews/_*.png

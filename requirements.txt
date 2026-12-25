@@ -1,0 +1,7 @@
+numpy>=1.26.0
+scipy>=1.11.0
+Pillow>=10.0.0
+imageio-ffmpeg>=0.5.1
+pygame-ce>=2.5.0
+Pygments>=2.17.0
+moderngl>=5.10.0
